@@ -1,0 +1,17 @@
+{
+  "git_revision": "ec524f1691a4eba9f01ac143a39c4851a57aa847",
+  "artifacts": {
+    "installer": {
+      "filename": "nCineLua-2026.12.r1-ec524f1-Win64-VS2022.exe",
+      "size": 2445809,
+      "timestamp": "2026-12-12T12:19:30Z",
+      "sha256": "caf0cdfd3803f7994c8e25450a63ccc5150cb2c44349d1add5114d04d6af7f43"
+    },
+    "portable": {
+      "filename": "nCineLua-2026.12.r1-ec524f1-Win64-VS2022.zip",
+      "size": 2918918,
+      "timestamp": "2026-12-12T12:19:31Z",
+      "sha256": "b3db01730d4709a9777e36f8361e9bd845e6cd1066d583d922e3f87a2975c739"
+    }
+  }
+}

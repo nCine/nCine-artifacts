@@ -1,0 +1,17 @@
+{
+  "git_revision": "ec524f1691a4eba9f01ac143a39c4851a57aa847",
+  "artifacts": {
+    "installer": {
+      "filename": "nCine-2026.12.r1-ec524f1-Win64-VS2022.exe",
+      "size": 15441553,
+      "timestamp": "2026-12-12T12:21:03Z",
+      "sha256": "fcffa318057b3f3fd2863dc96ad9497b9b7f341cb1815aa0a9c7ad619fa9bfbd"
+    },
+    "portable": {
+      "filename": "nCine-2026.12.r1-ec524f1-Win64-VS2022.zip",
+      "size": 23271020,
+      "timestamp": "2026-12-12T12:21:06Z",
+      "sha256": "6cb4fedc51b6cedc90f03dafafe652e4a7aefbf835a29025136ea7460a2d57d9"
+    }
+  }
+}
